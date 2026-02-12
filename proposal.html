@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>For My Valentine ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+            font-family: 'Georgia', serif;
+            text-align: center;
+            padding: 40px;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        h1 {
+            font-size: 50px;
+        }
+
+        p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 20px;
+            margin: 20px 0;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        button {
+            background-color: white;
+            color: #ff4b5c;
+            font-size: 22px;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff4b5c;
+            color: white;
+        }
+
+        #message {
+            font-size: 28px;
+            margin-top: 30px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>To My Beautiful Lynn ❤️</h1>
+
+    <img src="your-photo.jpg" alt="Us Together">
+
+    <p>
+        From the moment I met you, my life changed forever.
+        You are my best friend, my happiness, and my forever.
+        Every memory with you is my favorite memory.
+    </p>
+
+    <p>
+        This Valentine’s Day, I want to ask you something very important...
+    </p>
+
+    <button onclick="celebrate()">Will You Marry Me?</button>
+
+    <div id="message">She said YES!!! 💍❤️</div>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <script>
+        function celebrate() {
+            document.getElementById("message").style.display = "block";
+
+            var duration = 3 * 1000;
+            var end = Date.now() + duration;
+
+            (function frame() {
+                confetti({
+                    particleCount: 5,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 }
+                });
+                confetti({
+                    particleCount: 5,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 }
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        }
+    </script>
+
+</body>
+
+</html>
